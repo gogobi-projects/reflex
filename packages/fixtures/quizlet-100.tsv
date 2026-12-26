@@ -1,0 +1,100 @@
+Alkane	Saturated hydrocarbon with only single carbon–carbon bonds
+Alkene	Hydrocarbon containing a carbon–carbon double bond
+Alkyne	Hydrocarbon containing a carbon–carbon triple bond
+Nucleophile	Electron-pair donor in a bond-forming reaction
+Electrophile	Electron-pair acceptor in a bond-forming reaction
+Carbonyl group	A carbon atom double-bonded to oxygen
+Alcohol	Compound with a hydroxyl group attached to a saturated carbon
+Aldehyde	Carbonyl compound with at least one hydrogen attached to the carbonyl carbon
+Ketone	Carbonyl compound with two carbon groups bonded to the carbonyl carbon
+Carboxyl group	The –COOH functional group
+Enantiomers	Stereoisomers that are nonsuperimposable mirror images
+Diastereomers	Stereoisomers that are not mirror images
+Constitutional isomers	Compounds with the same molecular formula but different connectivity
+Chiral center in 2-butanol	Carbon 2
+Conjugate base	Species formed when an acid loses a proton
+Resonance contributors	Lewis structures with the same atom positions but different electron arrangements
+SN2 stereochemistry	Inversion of configuration at the reacting center
+SN1 rate law for substrate R–X	Rate = k[R–X]
+Ester hydrolysis under acidic conditions	Produces a carboxylic acid and an alcohol
+Benzene molecular formula	C₆H₆
+Derivative of sin x	cos x
+Derivative of cos x	−sin x
+Derivative of eˣ	eˣ
+Derivative of ln x for x > 0	1/x
+Derivative of xⁿ for positive integers n	nxⁿ⁻¹
+Derivative of a constant	0
+Product rule for u and v	(uv)′ = u′v + uv′
+Chain rule for f(g(x))	f′(g(x))g′(x)
+Quotient rule for u/v where v ≠ 0	(u′v − uv′)/v²
+An antiderivative of 2x	x²
+Integral of 1/x on an interval excluding zero	ln|x| + C
+Mean value of f on [a,b]	The integral of f from a to b divided by b − a, for a < b
+Limit of sin x divided by x as x approaches zero in radians	1
+Critical number of f	An input in the domain where the derivative vanishes or does not exist
+Inflection point	A point on the graph where concavity changes
+Geometric series with first term a and |r| < 1	Sum = a/(1 − r)
+Slope of a horizontal tangent	Zero
+Velocity in one dimension	Time derivative of position
+Acceleration in one dimension	Time derivative of velocity
+Arc length of a smooth graph y = f(x) on [a,b]	Integral of √(1 + (f′(x))²) from a to b
+Ribosome	Site of protein synthesis
+Mitochondrial matrix	Location of the citric acid cycle in eukaryotic cells
+Chloroplast	Organelle that carries out photosynthesis in plants
+Osmosis	Net movement of water across a selectively permeable membrane due to a water potential difference
+Diffusion	Net movement of particles down a concentration gradient
+Active transport	Energy-dependent transport against an electrochemical gradient
+Transcription	Synthesis of RNA from a DNA template
+Translation	Synthesis of a polypeptide from an mRNA sequence
+DNA base pairing	A pairs with T and G pairs with C
+RNA base replacing thymine	Uracil
+Codon	Three nucleotides in mRNA specifying an amino acid or stop signal
+Enzyme	Biological catalyst
+Substrate of an enzyme	Reactant on which the enzyme acts
+Homologous chromosomes	Chromosomes carrying the same genes at corresponding loci
+Anaphase of mitosis	Stage when sister chromatids separate
+Meiosis I	Division that separates homologous chromosomes
+Genotype	Genetic makeup of an organism
+Phenotype	Observable traits of an organism
+Xylem	Plant vascular tissue that transports water and dissolved minerals
+Phloem	Plant vascular tissue that transports sugars from sources to sinks
+Igneous rock	Rock formed by the solidification of molten material
+Sedimentary rock	Rock formed by accumulation and consolidation of sediment or by precipitation
+Metamorphic rock	Rock transformed in the solid state by heat, pressure or reactive fluids
+Magma	Molten or partially molten rock beneath the surface
+Lava	Molten rock erupted at the surface
+Granite	Coarse-grained felsic intrusive rock
+Basalt	Fine-grained mafic volcanic rock
+Obsidian	Volcanic glass formed by rapid cooling
+Slate	Low-grade foliated metamorphic rock often derived from shale
+Marble	Metamorphic rock derived from limestone or dolostone
+Quartz chemical formula	SiO₂
+Mohs hardness of diamond	10
+Cleavage in minerals	Tendency to break along planes of weak bonding
+Streak	Color of a mineral in powdered form
+Divergent plate boundary	Boundary where plates move apart
+Convergent plate boundary	Boundary where plates move toward each other
+Transform plate boundary	Boundary where plates slide laterally past each other
+Earthquake epicenter	Point on the surface directly above the earthquake focus
+P wave	Compressional seismic wave
+S wave	Shear seismic wave that cannot propagate through a liquid
+la biblioteca	the library
+el cuaderno	the notebook
+el lápiz	the pencil
+la ventana	the window
+la mesa	the table
+el árbol	the tree
+la montaña	the mountain
+el río	the river
+la estación de tren	the train station
+la lluvia	the rain
+aprender	to learn
+recordar	to remember
+olvidar	to forget
+escribir	to write
+leer	to read
+escuchar	to listen
+¿Dónde está el museo?	Where is the museum?
+¿Cuánto cuesta?	How much does it cost?
+Hasta mañana	See you tomorrow
+Muchas gracias	Thank you very much

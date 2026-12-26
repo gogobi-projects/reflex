@@ -1,0 +1,116 @@
+[
+  {
+    "subject": "Organic chemistry",
+    "notes": [
+      "# Organic chemistry",
+      "Electrophile: an electron pair acceptor",
+      "A nucleophile is defined as an electron pair donor.",
+      "Chirality refers to non-superimposability on a mirror image.",
+      "A carbonyl group consists of a carbon atom double-bonded to oxygen.",
+      "- **Enantiomers**: mirror-image stereoisomers that cannot be superimposed",
+      "Benzene formula = C₆H₆",
+      "Electrophile: an electron pair acceptor",
+      "Review the mechanism after lecture."
+    ],
+    "labels": [
+      ["electrophile", "an electron pair acceptor"],
+      ["nucleophile", "an electron pair donor"],
+      ["chirality", "non-superimposability on a mirror image"],
+      ["carbonyl group", "a carbon atom double-bonded to oxygen"],
+      ["enantiomers", "mirror-image stereoisomers that cannot be superimposed"],
+      ["benzene formula", "C₆H₆"]
+    ]
+  },
+  {
+    "subject": "Calculus",
+    "notes": [
+      "# Calculus",
+      "Derivative of sin(x): cos(x)",
+      "A critical number is defined as a domain value where the derivative is zero or undefined.",
+      "Concavity refers to the direction in which a curve bends.",
+      "## Rules",
+      "Derivative of a constant = 0",
+      "- Power rule for x³: 3x²",
+      "An antiderivative of cos(x): sin(x)",
+      "Derivative of sin(x): cos(x)",
+      "Draw a graph before using the rules."
+    ],
+    "labels": [
+      ["derivative of sin(x)", "cos(x)"],
+      ["critical number", "a domain value where the derivative is zero or undefined"],
+      ["concavity", "the direction in which a curve bends"],
+      ["derivative of a constant", "0"],
+      ["power rule for x³", "3x²"],
+      ["antiderivative of cos(x)", "sin(x)"]
+    ]
+  },
+  {
+    "subject": "Biology",
+    "notes": [
+      "# Biology",
+      "Translation: synthesis of a polypeptide from an mRNA sequence",
+      "An enzyme is defined as a biological catalyst.",
+      "A codon consists of three consecutive nucleotides.",
+      "## Cells",
+      "- **Ribosome**: site of protein synthesis",
+      "Cell diameter is measured in micrometers.",
+      "Phenotype refers to the observable traits of an organism.",
+      "Translation: synthesis of a polypeptide from an mRNA sequence",
+      "Sketch the cell membrane."
+    ],
+    "labels": [
+      ["translation", "synthesis of a polypeptide from an mRNA sequence"],
+      ["enzyme", "a biological catalyst"],
+      ["codon", "three consecutive nucleotides"],
+      ["ribosome", "site of protein synthesis"],
+      ["cell diameter", "micrometers"],
+      ["phenotype", "the observable traits of an organism"]
+    ]
+  },
+  {
+    "subject": "Geology",
+    "notes": [
+      "# Geology",
+      "Granite: a coarse-grained intrusive igneous rock",
+      "Basalt: a fine-grained mafic volcanic rock",
+      "## Observations",
+      "Streak refers to the color of a powdered mineral.",
+      "A tsunami can follow a submarine earthquake.",
+      "Mineral hardness is defined as resistance to scratching.",
+      "Oceanic crust formation at spreading ridges is caused by cooling and solidification of magma.",
+      "Quartz formula = SiO₂",
+      "Granite: a coarse-grained intrusive igneous rock"
+    ],
+    "labels": [
+      ["granite", "a coarse-grained intrusive igneous rock"],
+      ["basalt", "a fine-grained mafic volcanic rock"],
+      ["streak", "the color of a powdered mineral"],
+      ["mineral hardness", "resistance to scratching"],
+      ["oceanic crust formation", "cooling and solidification of magma"],
+      ["quartz formula", "SiO₂"]
+    ]
+  },
+  {
+    "subject": "Spanish",
+    "notes": [
+      "# Spanish",
+      "la biblioteca: the library",
+      "el árbol: the tree",
+      "## Travel",
+      "- la estación de tren: the train station",
+      "¿Cuánto cuesta?: How much does it cost?",
+      "la montaña = the mountain",
+      "recordar: to remember",
+      "la biblioteca: the library",
+      "Practice the accent marks aloud."
+    ],
+    "labels": [
+      ["la biblioteca", "the library"],
+      ["el árbol", "the tree"],
+      ["la estación de tren", "the train station"],
+      ["¿cuánto cuesta?", "How much does it cost?"],
+      ["la montaña", "the mountain"],
+      ["recordar", "to remember"]
+    ]
+  }
+]

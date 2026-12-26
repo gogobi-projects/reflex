@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Reflex",
+    "slug": "reflex-local",
+    "scheme": "reflex",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-font",
+      "expo-sharing"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

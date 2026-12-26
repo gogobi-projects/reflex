@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+.venv/
+__pycache__/
+.pytest_cache/
+*.db*
+*.sqlite*
+dist/
+.env*
+*.pem
+*.key
+coverage/
+*.log
+*.reflex.json
